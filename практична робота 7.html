@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Навчальне портфоліо веброзробника">
+  <title>Портфоліо веброзробника</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#home">Dev<span>Portfolio</span></a>
+      <nav class="navigation" aria-label="Головна навігація">
+        <a href="#about">Про мене</a>
+        <a href="#skills">Навички</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__content">
+        <p class="eyebrow">Вітаю на моїй сторінці</p>
+        <h1>Привіт! Я — майбутній <span>веброзробник</span></h1>
+        <p class="hero__text">Створюю сучасні, зручні та адаптивні вебсторінки. Постійно навчаюся і вдосконалюю свої навички.</p>
+        <a class="button" href="#projects">Переглянути проєкти</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">Коротко про мене</p>
+          <h2 class="section-title">Про мене</h2>
+          <p>Мене цікавлять інформаційні технології, дизайн і створення вебсайтів. Мені подобається перетворювати ідеї на зрозумілі та функціональні цифрові продукти.</p>
+          <p>Моя мета — розвиватися у сфері веброзробки, вивчати нові інструменти та створювати якісні проєкти.</p>
+        </div>
+        <div class="about__panel">
+          <div class="about__icon">{"</>"}</div>
+          <h3>Мій принцип</h3>
+          <p>Чистий код, простий дизайн і увага до деталей.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="skills">
+      <div class="container">
+        <p class="eyebrow">Що я вивчаю</p>
+        <h2 class="section-title">Навички</h2>
+        <div class="skills">
+          <div class="skill"><span>HTML</span><div class="skill__track"><div class="skill__value skill__value--html"></div></div></div>
+          <div class="skill"><span>CSS</span><div class="skill__track"><div class="skill__value skill__value--css"></div></div></div>
+          <div class="skill"><span>Адаптивна верстка</span><div class="skill__track"><div class="skill__value skill__value--responsive"></div></div></div>
+          <div class="skill"><span>Основи UI-дизайну</span><div class="skill__track"><div class="skill__value skill__value--design"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="eyebrow">Мої роботи</p>
+        <h2 class="section-title">Навчальні проєкти</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--one">01</div>
+            <div class="project-card__body"><h3 class="project-card__title">Сайт-портфоліо</h3><p class="project-card__description">Персональна сторінка з інформацією про навички та роботи.</p><span class="chip">HTML · CSS</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--two">02</div>
+            <div class="project-card__body"><h3 class="project-card__title">Сторінка навчального курсу</h3><p class="project-card__description">Макет платформи з картками курсів і навігацією.</p><span class="chip">CSS Grid · Flexbox</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--three">03</div>
+            <div class="project-card__body"><h3 class="project-card__title">Сайт міста</h3><p class="project-card__description">Інформаційна сторінка про цікаві місця та пам’ятки.</p><span class="chip">Адаптивний дизайн</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="container contact">
+        <div><p class="eyebrow">Зворотний зв’язок</p><h2 class="section-title">Контакти</h2><p>Дякую за перегляд мого навчального портфоліо!</p></div>
+        <a class="button button--light" href="mailto:example@email.com">Написати мені</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">© 2026 Навчальне портфоліо веброзробника</div></footer>
+</body>
+</html>

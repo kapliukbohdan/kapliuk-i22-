@@ -1,0 +1,372 @@
+/* Базові налаштування */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #203047;
+  line-height: 1.6;
+  background: #f7f9fc;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 90%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* Шапка та навігація — Flexbox */
+.site-header {
+  background: #ffffff;
+  box-shadow: 0 2px 14px rgba(20, 40, 70, 0.08);
+  position: relative;
+  z-index: 2;
+}
+
+.nav-wrap {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  color: #203047;
+  text-decoration: none;
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #16a6a1;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.navigation a {
+  color: #40516a;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.navigation a:hover {
+  color: #16a6a1;
+}
+
+.nav-button,
+.button {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  background: #16a6a1;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 11px 18px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.nav-button:hover,
+.button:hover {
+  background: #108782;
+  transform: translateY(-2px);
+}
+
+/* Головний банер */
+.hero {
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  color: #ffffff;
+  background: url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(12, 31, 49, 0.78), rgba(12, 31, 49, 0.15));
+}
+
+.hero-content {
+  position: relative;
+  padding: 80px 0;
+}
+
+.eyebrow {
+  color: #16a6a1;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+  color: #8df0e5;
+}
+
+.hero h1 {
+  max-width: 700px;
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+  line-height: 1.08;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  max-width: 540px;
+  font-size: 1.1rem;
+  margin-bottom: 28px;
+  color: #eef5fa;
+}
+
+.button-light {
+  background: #ffffff;
+  color: #147f7c;
+}
+
+.button-light:hover {
+  background: #e9fffc;
+}
+
+/* Секція напрямків */
+.section {
+  padding: 76px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-heading h2,
+.about h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+  color: #68778b;
+}
+
+/* CSS Grid: 3 колонки на комп'ютері */
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.destination-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(25, 45, 70, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(25, 45, 70, 0.14);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content h3 {
+  font-size: 1.25rem;
+  margin-bottom: 9px;
+}
+
+.card-content p {
+  min-height: 76px;
+  color: #68778b;
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.about {
+  background: #eaf5f4;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.about-content > * {
+  flex: 1;
+}
+
+.about-content > p {
+  color: #53657a;
+  font-size: 1.05rem;
+}
+
+.site-footer {
+  background: #17283d;
+  color: #d9e3ed;
+  padding: 34px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo {
+  color: #ffffff;
+}
+
+.footer-content p {
+  font-size: 0.9rem;
+}
+
+/* Планшети: 2 колонки */
+@media (max-width: 900px) {
+  .nav-wrap {
+    flex-wrap: wrap;
+    padding: 16px 0;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 22px;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .hero {
+    min-height: 440px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .about-content {
+    gap: 28px;
+  }
+}
+
+/* Смартфони: 1 колонка та вертикальне меню */
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .nav-wrap {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navigation {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 430px;
+    text-align: center;
+  }
+
+  .hero-content {
+    padding: 58px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero-text {
+    font-size: 0.98rem;
+  }
+
+  .section {
+    padding: 46px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 26px;
+  }
+
+  .section-heading h2,
+  .about h2 {
+    font-size: 1.75rem;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .destination-card img {
+    height: 210px;
+  }
+
+  .card-content {
+    padding: 18px;
+  }
+
+  .card-content p {
+    min-height: 0;
+  }
+
+  .about-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
